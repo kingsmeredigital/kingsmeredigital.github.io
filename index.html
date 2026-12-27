@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kingsmere Digital | Websites, Apps, Automation &amp; AI Agents</title>
+<meta name="description" content="Kingsmere Digital fixes the slow, manual and outdated parts of a business with websites, mobile apps, automation, lead generation tools and AI support agents.">
+<meta property="og:title" content="Kingsmere Digital | Websites, Apps, Automation &amp; AI Agents">
+<meta property="og:description" content="Kingsmere Digital fixes the slow, manual and outdated parts of a business with websites, mobile apps, automation, lead generation tools and AI support agents.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kingsmeredigital.github.io/">
+<meta property="og:site_name" content="Kingsmere Digital">
+<meta property="og:image" content="https://kingsmeredigital.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kingsmere Digital logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kingsmere Digital | Websites, Apps, Automation &amp; AI Agents">
+<meta name="twitter:description" content="Kingsmere Digital fixes the slow, manual and outdated parts of a business with websites, mobile apps, automation, lead generation tools and AI support agents.">
+<meta name="twitter:image" content="https://kingsmeredigital.github.io/og-image.png">
+<meta name="author" content="Abuzar Azeemi">
+<link rel="canonical" href="https://kingsmeredigital.github.io/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#07111F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Jost:wght@500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07111F; --bg2:#0C1A2E; --card:#0F1F36; --line:#1F3654;
+  --text:#F7F4EC; --muted:#9aa6c0; --accent:#1A78BE; --accent2:#5BE3DC; --green:#34d399;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+.mono{font-family:"JetBrains Mono",monospace}
+
+/* background glow */
+.glow{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(600px 400px at 15% 10%,rgba(26,120,190,.18),transparent 60%),
+             radial-gradient(500px 400px at 85% 30%,rgba(91,227,220,.12),transparent 60%)}
+
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(7,17,31,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:-.5px;display:flex;align-items:center;gap:10px}
+.logo img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid var(--accent);box-shadow:0 0 12px rgba(26,120,190,.4)}
+.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.portrait{position:relative;justify-self:center;width:min(360px,80vw);aspect-ratio:1}
+.portrait::before{content:"";position:absolute;inset:-6px;border-radius:50%;background:conic-gradient(from 200deg,var(--accent),var(--accent2),var(--accent));filter:blur(.5px);animation:spin 8s linear infinite}
+.portrait::after{content:"";position:absolute;inset:-40px;border-radius:50%;background:radial-gradient(circle,rgba(26,120,190,.35),transparent 65%);z-index:-1}
+.portrait img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid var(--bg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip{position:absolute;padding:8px 14px;border-radius:99px;background:rgba(15,31,54,.9);border:1px solid var(--line);font-size:.85rem;font-weight:600;white-space:nowrap;backdrop-filter:blur(6px);box-shadow:0 8px 24px rgba(0,0,0,.35);animation:float 4s ease-in-out infinite}
+.chip1{left:-24px;bottom:18%}
+.chip2{right:-18px;top:12%;animation-delay:-2s}
+@keyframes float{50%{transform:translateY(-8px)}}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:40px}.portrait{order:-1;width:min(240px,64vw)}.chip{font-size:.75rem}.chip1{left:-30px}.chip2{right:-30px}}
+.logo .lt{color:var(--text)}
+.logo .lt span{color:var(--accent)}
+nav ul{display:flex;gap:24px;list-style:none;font-size:.92rem;color:var(--muted)}
+nav ul a:hover{color:var(--text)}
+@media(max-width:720px){nav ul{display:none}}
+
+.hero{padding-block:96px 72px}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:.85rem;color:var(--muted);background:var(--bg2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.4}}
+h1{font-size:clamp(2.3rem,5.2vw,3.7rem);line-height:1.08;letter-spacing:-2px;margin:22px 0 18px;font-weight:800}
+.grad{background:linear-gradient(90deg,#FFE6A6,#D99F3D);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:1.15rem;color:var(--muted);max-width:640px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{padding:12px 22px;border-radius:12px;font-weight:600;font-size:.95rem;transition:.2s;border:1px solid var(--line)}
+.btn.primary{background:linear-gradient(90deg,#FFE6A6,#D99F3D);border:0;color:#07111F}
+h1,h2{font-family:Jost,Inter,sans-serif;font-weight:600!important}
+.logo .full{width:auto;height:44px;border:0;border-radius:0;box-shadow:none}
+.gem{justify-self:center;width:min(380px,72vw);filter:drop-shadow(0 24px 60px rgba(33,147,201,.45))}
+@media(max-width:860px){.gem{order:-1;width:min(210px,54vw)}}
+.founder{display:grid;grid-template-columns:200px 1fr;gap:36px;align-items:center;margin-bottom:48px}
+.founder img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:3px solid #D99F3D}
+.founder h2{margin-bottom:12px}.founder p{color:var(--muted);max-width:640px}
+@media(max-width:720px){.founder{grid-template-columns:1fr}.founder img{width:140px;height:140px}}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(26,120,190,.25)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:56px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{display:block;font-size:1.7rem;letter-spacing:-1px}
+.stat span{color:var(--muted);font-size:.88rem}
+
+section{padding-block:72px}
+.kicker{color:var(--accent2);font-size:.85rem;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);letter-spacing:-1px;margin:8px 0 32px}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;transition:.25s;position:relative;overflow:hidden}
+.card:hover{border-color:rgba(26,120,190,.6);transform:translateY(-4px)}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+.icon{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;margin-bottom:16px;background:rgba(26,120,190,.15)}
+.card ul{list-style:none;margin-top:14px}
+.card li{padding:5px 0 5px 24px;position:relative;font-size:.93rem}
+.card li::before{content:"→";position:absolute;left:0;color:var(--accent2)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{font-size:.78rem;padding:4px 10px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);color:var(--muted)}
+
+.timeline{position:relative;padding-left:28px;border-left:2px solid var(--line)}
+.job{position:relative;margin-bottom:36px}
+.job::before{content:"";position:absolute;left:-36px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.job .when{font-size:.85rem;color:var(--accent2)}
+.job h3{font-size:1.15rem;margin:2px 0}
+.job .org{color:var(--muted);font-size:.95rem;margin-bottom:8px}
+.job p{color:var(--muted);font-size:.95rem;max-width:720px}
+
+.proj .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.proj .arrow{color:var(--muted);transition:.2s}
+.proj:hover .arrow{color:var(--accent2);transform:translate(3px,-3px)}
+
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{padding:10px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:.92rem}
+
+.contact{text-align:center;background:linear-gradient(135deg,rgba(26,120,190,.18),rgba(91,227,220,.08));border:1px solid var(--line);border-radius:28px;padding:56px 24px}
+.contact p{color:var(--muted);max-width:560px;margin:0 auto 28px}
+.contact .cta{justify-content:center}
+.email{display:inline-block;font-size:clamp(1rem,3.5vw,1.35rem);margin-bottom:24px;padding:10px 18px;border-radius:12px;background:rgba(7,17,31,.5);border:1px solid var(--line);word-break:break-all}
+.email:hover{border-color:var(--accent2)}
+.stars{color:#fbbf24;letter-spacing:2px}
+.rating-line{color:var(--muted);margin:-16px 0 28px}
+.review{display:flex;flex-direction:column;gap:14px}
+.review blockquote{color:var(--text);font-size:.97rem;flex:1}
+.review figcaption{color:var(--muted);font-size:.86rem}
+.who{display:flex;align-items:center;gap:12px}
+.who b{color:var(--text)}
+.av{width:42px;height:42px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:1.1rem;color:#07111F}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:40px 0}
+
+/* hero network background */
+.hero-shell{position:relative;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.6;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.chip3{left:4%;top:-2%;animation-delay:-1s;border-color:rgba(26,120,190,.6);box-shadow:0 0 18px rgba(26,120,190,.35)}
+@media(max-width:860px){.chip3{left:-20px;top:0}}
+
+/* AI agents section */
+.ai-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:32px}
+.ai-head h2{margin-bottom:0}
+.ai-head p{color:var(--muted);max-width:460px}
+.new{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:99px;font-size:.7rem;letter-spacing:1px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;vertical-align:middle}
+.ai-panel{display:grid;grid-template-columns:1fr 1.35fr;gap:24px;align-items:stretch;margin-bottom:24px}
+@media(max-width:860px){.ai-panel{grid-template-columns:1fr}}
+.loop{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.loop svg{width:100%;max-width:340px;height:auto;margin:0 auto;display:block}
+.loop p{color:var(--muted);font-size:.9rem;text-align:center}
+.ring{fill:none;stroke:var(--line);stroke-width:2;stroke-dasharray:4 6}
+.node circle{fill:var(--bg2);stroke:var(--line);stroke-width:2;animation:nodeOn 4s infinite}
+.node text,.core text{fill:var(--text);text-anchor:middle;font-family:Inter,sans-serif}
+.node .lbl{font-size:11px;font-weight:600;fill:var(--muted)}
+.n2 circle{animation-delay:1s}.n3 circle{animation-delay:2s}.n4 circle{animation-delay:3s}
+@keyframes nodeOn{0%,18%{stroke:#5BE3DC;fill:rgba(91,227,220,.14)}26%,100%{stroke:var(--line);fill:var(--bg2)}}
+.core circle{fill:url(#coreG);filter:drop-shadow(0 0 18px rgba(26,120,190,.6))}
+.core .t1{font-size:12px;font-weight:800}
+.core .t2{font-size:9px;fill:#F7F4EC}
+.pulse-dot{fill:#5BE3DC;filter:drop-shadow(0 0 6px #5BE3DC)}
+.term{background:#070b15;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 1px rgba(26,120,190,.12);display:flex;flex-direction:column}
+.term-bar{display:flex;align-items:center;gap:6px;padding:11px 16px;border-bottom:1px solid var(--line);background:#0d1322}
+.term-bar i{width:10px;height:10px;border-radius:50%;background:#f87171}
+.term-bar i:nth-child(2){background:#fbbf24}.term-bar i:nth-child(3){background:#34d399}
+.term-bar span{margin-left:10px;font-size:.78rem;color:var(--muted)}
+.term-body{padding:18px;font-family:"JetBrains Mono",monospace;font-size:.8rem;line-height:1.7;min-height:330px;flex:1}
+.t-l{display:grid;grid-template-columns:64px 1fr;gap:8px;opacity:0;transform:translateX(-6px);transition:.35s;margin-bottom:4px}
+.t-l.on{opacity:1;transform:none}
+.t-l.cmd{grid-template-columns:1fr;color:var(--text);margin-bottom:10px}
+.t-l .r{color:var(--muted)}
+.k-think{color:#FFE6A6}.k-tool{color:var(--accent2)}.k-check{color:#fbbf24}.k-ok{color:var(--green)}
+.cursor{display:inline-block;width:8px;height:1em;background:var(--accent2);vertical-align:-2px;animation:pulse 1s steps(1) infinite}
+.t-note{font-family:Inter,sans-serif;font-size:.75rem;color:var(--muted);padding:0 18px 14px}
+.ai-card::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));opacity:.8}
+.ai-card .icon{background:linear-gradient(135deg,rgba(26,120,190,.25),rgba(91,227,220,.15))}
+.stack{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px;padding:18px 20px;border:1px dashed var(--line);border-radius:16px}
+.stack b{font-size:.85rem;color:var(--muted);font-weight:500;margin-right:6px}
+.stack span{font-size:.85rem;padding:6px 12px;border-radius:10px;background:var(--bg2);border:1px solid var(--line)}
+.skill.ai{border-color:rgba(26,120,190,.55);background:linear-gradient(135deg,rgba(26,120,190,.16),rgba(91,227,220,.06))}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.t-l{opacity:1;transform:none}}
+
+.demo video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:18px;background:#070b15}
+section{scroll-margin-top:50px}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+
+<nav><div class="wrap">
+  <a href="#" class="logo"><img class="full" src="logo-horizontal-on-dark.svg" alt="Kingsmere Digital" width="172" height="44"></a>
+  <ul>
+    <li><a href="#solutions">Solutions</a></li>
+    <li><a href="#demos">Demos</a></li>
+    <li><a href="#ai-agents">AI Agents</a></li>
+    <li><a href="#founder">Founder</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<div class="hero-shell">
+<canvas id="net" aria-hidden="true"></canvas>
+<header class="hero wrap">
+  <div class="hero-grid">
+  <div>
+  <span class="badge"><span class="dot"></span> Taking on new projects</span>
+  <h1>Tell us what slows your business down. <span class="grad">We'll build the fix.</span></h1>
+  <p class="lead">Kingsmere Digital builds websites, mobile apps, automations, lead generation tools and AI support agents. Every project starts from your problem, not from a technology.</p>
+  <div class="cta">
+    <a class="btn primary" href="mailto:abuzar.azeemi@gmail.com?subject=A%20problem%20I%20want%20fixed">Email us your problem</a>
+    <a class="btn" href="#demos">Watch the demos</a>
+  </div>
+  </div>
+  <img class="gem" src="symbol.svg" alt="" width="380" height="380">
+  </div>
+  <div class="stats">
+    <div class="stat"><b>5+</b><span>years of founder experience</span></div>
+    <div class="stat"><b>41</b><span>Fiverr orders delivered</span></div>
+    <div class="stat"><b>36</b><span>five-star client reviews</span></div>
+    <div class="stat"><b>5.0★</b><span>client ratings on Upwork & Fiverr</span></div>
+  </div>
+</header>
+</div>
+
+<section id="solutions" class="wrap reveal">
+  <div class="kicker">Problems we solve</div>
+  <h2>Does one of these sound familiar?</h2>
+  <div class="grid3">
+    <div class="card">
+      <div class="icon">💬</div>
+      <h3>"Customers wait too long for a reply"</h3>
+      <p>An AI support agent answers the common questions right away and passes the rest to your team.</p>
+      <ul>
+        <li>Website, WhatsApp or Telegram</li>
+        <li>Answers from your own documents and orders</li>
+        <li>Hands over to a person when unsure</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="icon">🔁</div>
+      <h3>"We copy the same data every day"</h3>
+      <p>Automation moves the data between your apps, so nobody has to do it by hand.</p>
+      <ul>
+        <li>Email, Sheets, CRM and invoices</li>
+        <li>Scheduled reports and alerts</li>
+        <li>Approval steps where mistakes are costly</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="icon">🎯</div>
+      <h3>"We don't have enough leads"</h3>
+      <p>A lead generation tool builds a clean, targeted list and keeps follow-ups from being forgotten.</p>
+      <ul>
+        <li>Business lists from permitted public sources</li>
+        <li>Duplicates and junk emails removed</li>
+        <li>Delivered to Excel, Sheets or your CRM</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="icon">🖥️</div>
+      <h3>"Our website doesn't bring in business"</h3>
+      <p>A fast, clear website or web app that makes it easy to buy, book or get in touch.</p>
+      <ul>
+        <li>Business sites, stores and dashboards</li>
+        <li>Payments, logins and admin panels</li>
+        <li>Works properly on phones</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="icon">📱</div>
+      <h3>"Our customers need an app"</h3>
+      <p>A mobile app connected to the systems you already use, starting with the features that matter most.</p>
+      <ul>
+        <li>Android and iOS</li>
+        <li>Small first version, then improve</li>
+        <li>Admin panel when you need one</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="icon">🛠️</div>
+      <h3>"Our app is old, slow or full of bugs"</h3>
+      <p>We find the cause, fix it, and upgrade the outdated parts without rebuilding everything.</p>
+      <ul>
+        <li>Bug fixes and new features</li>
+        <li>Vue 2 → 3, Nuxt 2 → 3, Node.js upgrades</li>
+        <li>Deployment support</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="demos" class="wrap reveal">
+  <div class="kicker">See it working</div>
+  <h2>Two demos, about 30 seconds each</h2>
+  <div class="grid2">
+    <div class="card demo">
+      <video controls muted playsinline preload="none" poster="media/whatsapp_demo.jpg" src="media/whatsapp_demo.mp4" aria-label="WhatsApp store assistant demo video, no sound"></video>
+      <h3>Store assistant on WhatsApp</h3>
+      <p>Tracks orders, finds products, answers policy questions and calls a human when needed. Runs on a demo store with sample data.</p>
+    </div>
+    <div class="card demo">
+      <video controls muted playsinline preload="none" poster="media/n8n_inbox_demo.jpg" src="media/n8n_inbox_demo.mp4" aria-label="AI inbox assistant demo video, no sound"></video>
+      <h3>AI inbox assistant</h3>
+      <p>Reads each email, sorts leads from support and spam, and drafts a reply for you to approve. Runs on sample emails.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ai-agents" class="wrap reveal">
+  <div class="ai-head">
+    <div>
+      <div class="kicker">AI Agents <span class="new">NEW</span></div>
+      <h2>AI agents that <span class="grad">do the work</span>, not just chat</h2>
+    </div>
+    <p>An agent gets a goal, plans the steps, uses your real tools (email, CRM, Sheets, databases, APIs) and checks its own results. Risky steps wait for your approval.</p>
+  </div>
+
+  <div class="ai-panel">
+    <div class="loop">
+      <svg viewBox="0 0 320 320" role="img" aria-label="Agent loop: goal, plan, act with tools, check, repeat">
+        <defs><radialGradient id="coreG"><stop offset="0" stop-color="#2193C9"/><stop offset="1" stop-color="#18489F"/></radialGradient></defs>
+        <path id="orbit" class="ring" d="M160,50 A110,110 0 1,1 159.99,50"/>
+        <g class="core"><circle cx="160" cy="160" r="46"/><text class="t1" x="160" y="158">LLM</text><text class="t2" x="160" y="174">reasoning</text></g>
+        <g class="node n1"><circle cx="160" cy="50" r="32"/><text x="160" y="48" font-size="16">🎯</text><text class="lbl" x="160" y="66">Goal</text></g>
+        <g class="node n2"><circle cx="270" cy="160" r="32"/><text x="270" y="158" font-size="16">🧭</text><text class="lbl" x="270" y="176">Plan</text></g>
+        <g class="node n3"><circle cx="160" cy="270" r="32"/><text x="160" y="268" font-size="16">🛠️</text><text class="lbl" x="160" y="286">Use tools</text></g>
+        <g class="node n4"><circle cx="50" cy="160" r="32"/><text x="50" y="158" font-size="16">✅</text><text class="lbl" x="50" y="176">Check</text></g>
+        <circle class="pulse-dot" r="5"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></circle>
+      </svg>
+      <p>Goal → plan → use tools → check, repeated until the job is done.</p>
+    </div>
+
+    <div class="term" aria-label="Example AI agent run">
+      <div class="term-bar"><i></i><i></i><i></i><span>lead-agent · example run</span></div>
+      <div class="term-body" id="term"></div>
+      <div class="t-note">Example of a sales-inbox agent. Tools, steps and approvals are set up for each client.</div>
+    </div>
+  </div>
+
+  <div class="grid3">
+    <div class="card ai-card">
+      <div class="icon">🧠</div>
+      <h3>Tool-using AI agents</h3>
+      <p>Agents that call your APIs, databases and apps to finish multi-step tasks from start to end.</p>
+    </div>
+    <div class="card ai-card">
+      <div class="icon">📚</div>
+      <h3>Chat with your documents</h3>
+      <p>RAG assistants that answer from your PDFs, Notion, website or database, and show the source of each answer.</p>
+    </div>
+    <div class="card ai-card">
+      <div class="icon">💬</div>
+      <h3>Support & sales chatbots</h3>
+      <p>Telegram, WhatsApp, Discord or website agents that reply to customers, qualify leads and hand off to a human.</p>
+    </div>
+    <div class="card ai-card">
+      <div class="icon">🔁</div>
+      <h3>AI workflows in n8n</h3>
+      <p>Classify emails, summarise tickets, read invoices and send the results to Sheets, your CRM or Slack.</p>
+    </div>
+    <div class="card ai-card">
+      <div class="icon">🔌</div>
+      <h3>MCP servers & integrations</h3>
+      <p>Connect Claude, ChatGPT or Cursor to your company's tools and data, with access limited to what you allow.</p>
+    </div>
+    <div class="card ai-card">
+      <div class="icon">🛡️</div>
+      <h3>Built to be reliable</h3>
+      <p>Logging, retries, spending limits and approval steps, so the agent never does anything risky on its own.</p>
+    </div>
+  </div>
+
+  <div class="stack"><b>Works with</b><span>OpenAI</span><span>Claude</span><span>Gemini</span><span>LangChain</span><span>LangGraph</span><span>n8n</span><span>MCP</span><span>Vector databases</span><span>Python</span><span>Node.js</span></div>
+</section>
+
+<section id="founder" class="wrap reveal">
+  <div class="founder">
+    <img src="abuzar.jpg" alt="Abuzar Azeemi" width="200" height="200" loading="lazy">
+    <div>
+      <div class="kicker">Founder</div>
+      <h2>Abuzar Azeemi</h2>
+      <p>You work directly with me, from the first email to delivery. I'm a software developer with 5+ years of experience and 41 delivered Fiverr orders, rated 5.0★. Kingsmere Digital is my studio.</p>
+    </div>
+  </div>
+  <div class="timeline">
+    <div class="job">
+      <div class="when mono">2020 — Present</div>
+      <h3>Freelance Developer</h3>
+      <div class="org">Fiverr & Upwork · Remote</div>
+      <p>Web development and automation projects for clients worldwide: full-stack web apps, Nuxt migrations, bug fixes, Shopify theme customizations, Python scripts and trading bot setups. 5.0★ across 36 reviews.</p>
+    </div>
+    <div class="job">
+      <div class="when mono">Jan 2023 — Nov 2025</div>
+      <h3>Senior Web Developer</h3>
+      <div class="org">INDEX Holding · Dubai, UAE</div>
+      <p>Designed, built and maintained full-stack web applications with Vue, React, Node.js and Express. Built REST APIs, MongoDB data models and responsive interfaces, working in an agile team.</p>
+    </div>
+    <div class="job">
+      <div class="when mono">Nov 2021 — Dec 2022</div>
+      <h3>Senior JavaScript Developer</h3>
+      <div class="org">GeniusMindZone</div>
+      <p>Developed Vue.js and React front ends and Node.js / Express back ends, turned designs into reusable components, and fixed production issues across the stack.</p>
+    </div>
+    <div class="job">
+      <div class="when mono">Dec 2020 — Mar 2021</div>
+      <h3>Web Developer</h3>
+      <div class="org">Planetsid · Faisalabad</div>
+    </div>
+    <div class="job">
+      <div class="when mono">Sep 2020 — Dec 2020</div>
+      <h3>Python Developer (Data Extraction)</h3>
+      <div class="org">BrainPlow · Lahore</div>
+      <p>Built Python scripts to collect and process web data.</p>
+    </div>
+    <div class="job">
+      <div class="when mono">2016 — 2020</div>
+      <h3>BS Computer Science</h3>
+      <div class="org">GC University Faisalabad</div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="wrap reveal">
+  <div class="kicker">Portfolio</div>
+  <h2>Selected projects</h2>
+  <div class="grid3">
+    <a class="card proj" href="https://github.com/abuzarazeemi/whatsapp-ai-store-assistant" target="_blank" rel="noopener">
+      <div class="top"><div class="icon">💬</div><span class="tag">Code on GitHub ↗</span></div>
+      <h3>WhatsApp AI Store Assistant</h3>
+      <p>AI agent for online stores on WhatsApp: order tracking, product search, policy answers, cash-on-delivery confirmation and human handoff, using OpenAI or Claude tool calling.</p>
+      <div class="tags"><span class="tag">AI agent</span><span class="tag">Node.js</span><span class="tag">WhatsApp API</span><span class="tag">LLM tools</span></div>
+    </a>
+    <div class="card proj">
+      <div class="top"><div class="icon">📚</div><span class="tag">Demo · code on request</span></div>
+      <h3>Document Support Assistant</h3>
+      <p>Answers customer questions from a company's own documents, shows the source of each answer, and hands over to a person when it isn't sure.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">HTTP API</span></div>
+    </div>
+    <div class="card proj">
+      <div class="top"><div class="icon">🎯</div><span class="tag">Demo · code on request</span></div>
+      <h3>Lead List Builder</h3>
+      <p>Collects business listings, finds contact details on each website, removes duplicates and junk, and saves a clean list to CSV, Excel or Google Sheets.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Lead generation</span><span class="tag">Google Sheets</span></div>
+    </div>
+    <div class="card proj">
+      <div class="top"><div class="icon">📈</div><span class="tag">Private</span></div>
+      <h3>AutoBot — Crypto Trading Bot</h3>
+      <p>Freqtrade-based trading system with custom strategies, backtesting, risk controls and paper trading before any live use.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Freqtrade</span><span class="tag">pandas</span></div>
+    </div>
+    <a class="card proj" href="https://muraqbahall-fsd.vercel.app" target="_blank" rel="noopener">
+      <div class="top"><div class="icon">🧘</div><span class="tag">Live demo ↗</span></div>
+      <h3>Muraqba Hall</h3>
+      <p>Full-stack MERN web app with a React + Tailwind front end and a separate Node.js / Express API back end.</p>
+      <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Tailwind</span></div>
+    </a>
+    <a class="card proj" href="https://paperdaz.com" target="_blank" rel="noopener">
+      <div class="top"><div class="icon">📄</div><span class="tag">Live site ↗</span></div>
+      <h3>Paperdaz</h3>
+      <p>Production web platform built with Nuxt, TypeScript and SCSS, deployed and maintained across dev and live environments.</p>
+      <div class="tags"><span class="tag">Nuxt</span><span class="tag">TypeScript</span><span class="tag">SCSS</span></div>
+    </a>
+    <div class="card proj">
+      <div class="top"><div class="icon">🚀</div><span class="tag">Client work</span></div>
+      <h3>Nuxt 2 → Nuxt 3 Migration</h3>
+      <p>Five-week migration of a client's production project from Nuxt 2 to Nuxt 3, including the final technical hurdles and deployment.</p>
+      <div class="tags"><span class="tag">Nuxt 3</span><span class="tag">Vue 3</span><span class="tag">Migration</span></div>
+    </div>
+    <div class="card proj">
+      <div class="top"><div class="icon">🔧</div><span class="tag">Client work</span></div>
+      <h3>Node.js Upgrade & Bug Fixing</h3>
+      <p>Upgraded client apps to newer Node.js versions and fixed production bugs, working through screen shares for fast diagnosis.</p>
+      <div class="tags"><span class="tag">Node.js</span><span class="tag">Debugging</span></div>
+    </div>
+    <a class="card proj" href="https://github.com/abuzarazeemi/paperlink" target="_blank" rel="noopener">
+      <div class="top"><div class="icon">🎓</div><span class="arrow">↗</span></div>
+      <h3>PaperLink LMS</h3>
+      <p>Learning management system built with Nuxt.</p>
+      <div class="tags"><span class="tag">Nuxt</span><span class="tag">Vue</span></div>
+    </a>
+    <a class="card proj" href="https://github.com/abuzarazeemi/gogo" target="_blank" rel="noopener">
+      <div class="top"><div class="icon">🛒</div><span class="arrow">↗</span></div>
+      <h3>GoGo eCommerce</h3>
+      <p>eCommerce website built with Nuxt.js.</p>
+      <div class="tags"><span class="tag">Nuxt</span><span class="tag">eCommerce</span></div>
+    </a>
+    <a class="card proj" href="https://github.com/abuzarazeemi/tomidiet" target="_blank" rel="noopener">
+      <div class="top"><div class="icon">🥗</div><span class="arrow">↗</span></div>
+      <h3>TomiDiet</h3>
+      <p>Diet plan website built with Nuxt and Firebase.</p>
+      <div class="tags"><span class="tag">Nuxt</span><span class="tag">Firebase</span></div>
+    </a>
+    <a class="card proj" href="https://github.com/abuzarazeemi/htj-board" target="_blank" rel="noopener">
+      <div class="top"><div class="icon">💳</div><span class="arrow">↗</span></div>
+      <h3>HTJ Board</h3>
+      <p>Web app with Paddle payments and a Supabase back end.</p>
+      <div class="tags"><span class="tag">Supabase</span><span class="tag">Paddle</span></div>
+    </a>
+    <a class="card proj" href="https://github.com/abuzarazeemi/GerosVenezuella" target="_blank" rel="noopener">
+      <div class="top"><div class="icon">💱</div><span class="arrow">↗</span></div>
+      <h3>Geros Venezuela</h3>
+      <p>Currency exchange web platform for Venezuela.</p>
+      <div class="tags"><span class="tag">Web App</span></div>
+    </a>
+  </div>
+</section>
+
+<section id="reviews" class="wrap reveal">
+  <div class="kicker">Testimonials</div>
+  <h2>What clients say</h2>
+  <p class="rating-line"><span class="stars">★★★★★</span> <b>5.0</b> average from 35 Fiverr reviews and Upwork</p>
+  <div class="grid3">
+    <figure class="card review">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Abuzar helped me migrate a project from Nuxt 2 to Nuxt 3 and did an outstanding job. He was extremely knowledgeable, patient through the final technical hurdles, and quick to respond throughout."</blockquote>
+      <figcaption class="who"><span class="av" style="background:#D99F3D">V</span><span><b>vitushsl0</b><br><small>🇩🇪 Germany · Fiverr</small></span></figcaption>
+    </figure>
+    <figure class="card review">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Another awesome job done by Abuzar, I'm really impressed every time we cooperate. Great expertise, communication and delivery. My #1 choice when I need development support."</blockquote>
+      <figcaption class="who"><span class="av" style="background:#5BE3DC">M</span><span><b>metastudiocz</b><br><small>🇹🇭 Thailand · Fiverr, repeat client</small></span></figcaption>
+    </figure>
+    <figure class="card review">
+      <div class="stars">★★★★★</div>
+      <blockquote>"If you have a bug you are looking to fix this is your guy! We were able to get on a couple of screen shares to communicate the issue and it made all the difference."</blockquote>
+      <figcaption class="who"><span class="av" style="background:#f472b6">C</span><span><b>casebloom</b><br><small>🇺🇸 United States · Fiverr</small></span></figcaption>
+    </figure>
+    <figure class="card review">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Great work and very quick to reply. Also did support with deployment when I ran into troubles which was not in the agreed terms."</blockquote>
+      <figcaption class="who"><span class="av" style="background:#34d399">H</span><span><b>henrikba</b><br><small>🇩🇪 Germany · Fiverr</small></span></figcaption>
+    </figure>
+    <figure class="card review">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Fast, reliable and bug free update to a newer node version. Very well done."</blockquote>
+      <figcaption class="who"><span class="av" style="background:#fbbf24">D</span><span><b>domutom</b><br><small>🇩🇪 Germany · Fiverr</small></span></figcaption>
+    </figure>
+    <figure class="card review">
+      <div class="stars">★★★★★</div>
+      <blockquote>"Great design of the requested customisations, can highly recommend."</blockquote>
+      <figcaption class="who"><span class="av" style="background:#60a5fa">A</span><span><b>Arthur R.</b><br><small>Upwork</small></span></figcaption>
+    </figure>
+  </div>
+  <div class="cta" style="margin-top:28px"><a class="btn" href="https://www.fiverr.com/abuzarazeemi" target="_blank" rel="noopener">Read all reviews on Fiverr ↗</a></div>
+</section>
+
+<section id="skills" class="wrap reveal">
+  <div class="kicker">Toolbox</div>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span class="skill ai">AI Agents</span><span class="skill ai">OpenAI API</span><span class="skill ai">Claude API</span><span class="skill ai">LangChain</span><span class="skill ai">LangGraph</span>
+    <span class="skill ai">RAG</span><span class="skill ai">Vector databases</span><span class="skill ai">MCP</span><span class="skill ai">Function calling</span><span class="skill ai">Prompt engineering</span>
+    <span class="skill">Python</span><span class="skill">n8n</span><span class="skill">pandas</span><span class="skill">Selenium</span>
+    <span class="skill">Google Sheets API</span><span class="skill">Telegram Bot API</span><span class="skill">Freqtrade</span>
+    <span class="skill">JavaScript</span><span class="skill">TypeScript</span><span class="skill">Vue 3</span><span class="skill">Nuxt</span>
+    <span class="skill">React</span><span class="skill">Node.js</span><span class="skill">Express</span><span class="skill">MongoDB</span>
+    <span class="skill">Firebase</span><span class="skill">Supabase</span><span class="skill">REST APIs</span><span class="skill">Git</span><span class="skill">Linux / VPS</span>
+  </div>
+</section>
+
+<section id="contact" class="wrap reveal">
+  <div class="contact">
+    <div class="kicker">Let's work together</div>
+    <h2>What would you like fixed?</h2>
+    <p>Describe the problem in a few lines. You'll get a clear plan, a fixed price and a timeline. No call needed.</p>
+    <a class="email mono" href="mailto:abuzar.azeemi@gmail.com?subject=A%20problem%20I%20want%20fixed">abuzar.azeemi@gmail.com</a>
+    <div class="cta">
+      <a class="btn primary" href="mailto:abuzar.azeemi@gmail.com?subject=A%20problem%20I%20want%20fixed">Email us</a>
+      <a class="btn" href="https://www.linkedin.com/in/abuzar-irshad/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://www.upwork.com/freelancers/~013b8061f4589e442e" target="_blank" rel="noopener">Upwork</a>
+      <a class="btn" href="https://www.fiverr.com/abuzarazeemi" target="_blank" rel="noopener">Fiverr</a>
+      <a class="btn" href="https://github.com/abuzarazeemi" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="y"></span> Kingsmere Digital · Founded by Abuzar Azeemi · Working remotely worldwide</footer>
+
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), {threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// agent terminal demo
+const LINES = [
+  ['cmd','','$ agent run "Add today\'s new sales leads from the inbox to the CRM"'],
+  ['k-think','think','Plan: read inbox → find sales emails → pull contact details → update CRM'],
+  ['k-tool','tool','gmail.search(newer_than: 1d)', '14 emails'],
+  ['k-tool','tool','llm.classify(14 emails)', '3 sales leads'],
+  ['k-tool','tool','llm.extract(name, company, budget)', '3 records'],
+  ['k-check','check','One lead has a budget over $5k, so asking for approval'],
+  ['k-ok','human','Approved on Telegram'],
+  ['k-tool','tool','crm.create_contact × 3', 'done'],
+  ['k-ok','done','3 leads added, summary sent to Slack · 38s']
+];
+const term = document.getElementById('term');
+function line([c,l,t,r]){
+  const d = document.createElement('div');
+  d.className = 't-l ' + (c==='cmd' ? 'cmd' : '');
+  if (c==='cmd') d.textContent = t;
+  else d.innerHTML = '<span class="'+c+'">'+l+'</span><span>'+t+(r?' <span class="r">→ '+r+'</span>':'')+'</span>';
+  return d;
+}
+function runTerm(){
+  term.innerHTML = '';
+  if (RM){ LINES.forEach(x => { const d=line(x); d.classList.add('on'); term.appendChild(d); }); return; }
+  let i = 0;
+  const cur = document.createElement('span'); cur.className = 'cursor';
+  (function step(){
+    cur.remove();
+    if (i < LINES.length){
+      const d = line(LINES[i++]); term.appendChild(d); requestAnimationFrame(()=>d.classList.add('on'));
+      term.appendChild(cur); setTimeout(step, i===1 ? 1100 : 850);
+    } else { term.appendChild(cur); setTimeout(runTerm, 5000); }
+  })();
+}
+let started = false;
+new IntersectionObserver(es => { if (es[0].isIntersecting && !started){ started = true; runTerm(); } }, {threshold:.3}).observe(term);
+
+// hero network background
+(function(){
+  const c = document.getElementById('net'), x = c.getContext('2d');
+  let w, h, pts, raf, dpr = Math.min(devicePixelRatio || 1, 2);
+  function size(){
+    w = c.clientWidth; h = c.clientHeight; c.width = w*dpr; c.height = h*dpr; x.setTransform(dpr,0,0,dpr,0,0);
+    const n = Math.round(Math.min(70, w*h/18000));
+    pts = Array.from({length:n}, () => ({x:Math.random()*w, y:Math.random()*h, vx:(Math.random()-.5)*.35, vy:(Math.random()-.5)*.35}));
+  }
+  function draw(){
+    x.clearRect(0,0,w,h);
+    for (const p of pts){ p.x+=p.vx; p.y+=p.vy; if(p.x<0||p.x>w)p.vx*=-1; if(p.y<0||p.y>h)p.vy*=-1; }
+    for (let i=0;i<pts.length;i++) for (let j=i+1;j<pts.length;j++){
+      const a=pts[i], b=pts[j], d=Math.hypot(a.x-b.x, a.y-b.y);
+      if (d<130){ x.strokeStyle='rgba(26,120,190,'+(1-d/130)*.35+')'; x.lineWidth=1; x.beginPath(); x.moveTo(a.x,a.y); x.lineTo(b.x,b.y); x.stroke(); }
+    }
+    for (const p of pts){ x.fillStyle='rgba(91,227,220,.7)'; x.beginPath(); x.arc(p.x,p.y,1.6,0,6.3); x.fill(); }
+    if (!RM) raf = requestAnimationFrame(draw);
+  }
+  size(); draw();
+  addEventListener('resize', () => { cancelAnimationFrame(raf); size(); draw(); });
+  document.addEventListener('visibilitychange', () => { cancelAnimationFrame(raf); if (!document.hidden) draw(); });
+})();
+</script>
+</body>
+</html>
